@@ -1,2 +1,1 @@
-# Hi All
-# This repo contains code for entire MLOps module!
+# Hi I am Kuntal, making changes from the github website.
